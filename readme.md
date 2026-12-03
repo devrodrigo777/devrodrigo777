@@ -1,57 +1,37 @@
-👋 Olá, eu sou o Rodrigo Lopes Chaves de Aguiar!
-Engenheiro de Software em formação (7º semestre) focado em criar soluções full stack robustas e escaláveis. Tenho experiência em transformar ideias em produtos digitais, desde sistemas de gestão até micro SaaS interativos.
-+4
+# 👋 Hi, I'm Rodrigo Lopes Chaves de Aguiar
 
-🛠️ Habilidades Técnicas
+**Full Stack Developer**
 
-Linguagens: TypeScript, JavaScript (ES6+), Java, PHP, Python e HTML5/CSS3.
+Software Engineering student (graduation on end of December 2026) and Systems Developer intern at Knauf. I build robust, scalable web applications and turn ideas into digital products, from management systems and interactive micro SaaS to industrial digitalization solutions for manufacturing plants.
 
+## 🛠️ Technical Skills
 
-Front-end: React, Tailwind CSS, Shadcn/UI, Material-UI e Bootstrap.
-+3
+- **Languages:** C#, Python, Java, TypeScript, JavaScript (ES6+), PHP, SQL, HTML5/CSS3
+- **Digitalization:** Ignition, SAP automation
+- **Front-end:** React, Vite, Tailwind CSS, Shadcn/UI, Material UI, Bootstrap
+- **Back-end:** Node.js (Express, Fastify), NestJS, ASP.NET, EF Core, FastAPI, CodeIgniter
+- **Databases:** PostgreSQL (Supabase), SQL Server, MySQL, SQLite, MongoDB, Redis
+- **Tools & Practices:** Git, Docker, Gradle, Prisma ORM, REST APIs, Agile (Scrum)
 
+## 🚀 Featured Projects
 
-Back-end: Node.js (Express, Fastify), NestJS e CodeIgniter.
-+4
+- **EasyLOTOTO:** interactive plant map for the visual management of LOTOTO (Lockout/Tagout/Tryout), with lock history, Excel import, PDF reports and audit trail. *React, Node.js, SQLite.*
+- **Lubcron:** industrial lubrication management platform with task planning, execution tracking, analytics dashboards, technician routes and push notifications. *React, Node.js, PostgreSQL, Redis, Docker.*
+- **AndonScreen on Ignition:** recreation of a legacy Andon system on the Ignition platform, using reusable components and OPC-based data. *Ignition, SCADA.*
+- **Rodsys:** ERP for automotive service centers, with a Kanban board for work orders, inventory control and automated financial workflows. *React, Node.js, TypeScript, PostgreSQL.*
+- **GestãoGraf (this repository):** management system with Google authentication and hybrid persistence (local + Supabase), focused on performance and productivity.
+- **Céu Noturno:** interactive micro SaaS built with React and MongoDB.
+- **Oxifeedback:** feedback analysis system with a UX/UI focus for automotive service centers.
+- **Dygobet platform:** complex implementation involving payment and casino API integrations.
 
+## 🎓 Education & Courses
 
-Banco de Dados: PostgreSQL (Supabase), MongoDB, MySQL e SQLite.
-+4
+- **B.Sc. in Software Engineering:** Estácio de Sá University (2023 – 2026)
+- **Node.js API Development (NLW Journey):** Rocketseat
+- **Artificial Intelligence for Productivity:** Conquer School
 
+## 🔗 Let's connect
 
-Ferramentas & Metodologias: Git (Gestão de configuração avançada), Metodologias Ágeis (Scrum), Docker e APIs REST.
-+3
-
-🚀 Projetos em Destaque
-GestãoGraf (Este Repositório): Sistema de gestão com autenticação Google e persistência híbrida (Local + Supabase), focado em performance e produtividade.
-
-
-Céu Noturno: Micro SaaS interativo desenvolvido com React e MongoDB.
-+1
-
-
-Oxifeedback: Sistema de análise de feedback com foco em UX/UI para centros automotivos.
-
-
-Plataforma Dygobet: Implementação complexa envolvendo integrações de APIs de pagamento e cassino.
-
-📈 Educação e Certificações
-
-Engenharia de Software - Universidade Estácio de Sá (2023-2026).
-+1
-
-
-NLW Journey (NodeJS) - Rocketseat.
-
-
-Inteligência Artificial aplicada à Produtividade - Escola Conquer.
-
-🔗 Vamos nos conectar?
-
-Perfil Principal: @RodrigoLCA.
-
-
-LinkedIn: linkedin.com/in/rodrigolca.
-
-
-E-mail: rodrigolca@gmail.com.
+- 💼 LinkedIn: [linkedin.com/in/rodrigolca](https://linkedin.com/in/rodrigolca)
+- ✉️ Email: rodrigolca@gmail.com
+- 🐙 GitHub: [@RodrigoLCA](https://github.com/RodrigoLCA)
